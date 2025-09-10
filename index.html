@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="ml">
+<head>
+  <meta charset="UTF-8">
+  <title>Mathew ❤️ Annu</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500&family=Manjari&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(135deg, #fff0f5, #ffe6eb, #fff9f7);
+      color: #333;
+      text-align: center;
+      overflow-x: hidden;
+      min-height: 100vh;
+      position: relative;
+    }
+
+    header {
+      padding: 2rem;
+      background: transparent;
+      color: #b20059;
+      position: relative;
+      z-index: 2;
+    }
+
+    header .title {
+      font-family: 'Dancing Script', cursive;
+      font-size: 3rem;
+      display: block;
+      margin-bottom: 0.5rem;
+    }
+
+    .music-hint {
+      font-size: 1rem;
+      color: #b20059;
+      font-style: italic;
+    }
+
+    .gallery {
+      display: flex;
+      flex-direction: column;
+      gap: 3rem;
+      margin: 2rem auto;
+      max-width: 900px;
+      position: relative;
+      z-index: 2;
+    }
+
+    .gallery-item {
+      display: flex;
+      align-items: center;
+      gap: 2rem;
+      text-align: left;
+    }
+
+    .gallery img {
+      width: 45%;
+      border-radius: 16px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 2s ease, transform 2s ease;
+    }
+
+    .caption {
+      flex: 1;
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 2.2s ease, transform 2.2s ease;
+    }
+
+    .caption h3 {
+      font-family: 'Dancing Script', cursive;
+      font-size: 1.8rem;
+      margin: 0 0 0.6rem;
+      color: #b20059;
+    }
+
+    .caption p {
+      font-family: 'Dancing Script', cursive;
+      font-size: 1.3rem;
+      margin: 0;
+      color: #d63384;
+      line-height: 1.8rem;
+    }
+
+    footer {
+      padding: 2rem;
+      font-size: 1.8rem;
+      line-height: 2.6rem;
+      font-family: 'Manjari', sans-serif;
+      color: #b20059;
+      margin-top: 3rem;
+      border-radius: 12px;
+      position: relative;
+      z-index: 2;
+      text-shadow: 1px 1px 3px rgba(255,255,255,0.6);
+    }
+
+    footer span {
+      display: block;
+      margin-bottom: 0.6rem;
+      opacity: 0;
+      transform: translateY(15px);
+      transition: opacity 1.5s ease, transform 1.5s ease;
+    }
+
+    footer span.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .visible {
+      opacity: 1 !important;
+      transform: translateY(0) !important;
+    }
+
+    audio { display: none; }
+
+    /* Floating hearts */
+    .heart {
+      position: fixed;
+      bottom: -50px;
+      font-size: 2rem;
+      color: rgba(255, 105, 180, 0.3);
+      animation: float 12s linear infinite;
+      z-index: 1;
+    }
+    @keyframes float {
+      0% { transform: translateY(100vh) scale(0.5); opacity: 0; }
+      20% { opacity: 1; }
+      100% { transform: translateY(-10vh) scale(1); opacity: 0; }
+    }
+
+    @media (max-width: 700px) {
+      .gallery-item {
+        flex-direction: column;
+        text-align: center;
+      }
+      .gallery img { width: 100%; }
+      .caption { text-align: center; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <span class="title">Mathew ❤️ Annu</span>
+    <div class="music-hint">Click anywhere to start music 🎵</div>
+  </header>
+
+  <!-- Floating hearts -->
+  <div class="heart" style="left: 10%; animation-delay: 0s;">❤</div>
+  <div class="heart" style="left: 30%; animation-delay: 4s;">❤</div>
+  <div class="heart" style="left: 50%; animation-delay: 2s;">❤</div>
+  <div class="heart" style="left: 70%; animation-delay: 6s;">❤</div>
+  <div class="heart" style="left: 85%; animation-delay: 8s;">❤</div>
+
+  <div class="gallery">
+    <div class="gallery-item">
+      <img src="images/img1.png" alt="Memory 1">
+      <div class="caption">
+        <h3>The Dream Phase</h3>
+        <p>Everything feels perfect. Love is effortless, exciting, and full of possibilities.</p>
+      </div>
+    </div>
+    <div class="gallery-item">
+      <img src="images/img2.png" alt="Memory 2">
+      <div class="caption">
+        <h3>The Discovery Phase</h3>
+        <p>You start to see each other's real habits, flaws, and differences but it still feels manageable.</p>
+      </div>
+    </div>
+    <div class="gallery-item">
+      <img src="images/img3.png" alt="Memory 3">
+      <div class="caption">
+        <h3>The Struggle Phase</h3>
+        <p>Conflicts grow, expectations clash, and doubts creep in. This is where many couples give up.</p>
+      </div>
+    </div>
+    <div class="gallery-item">
+      <img src="images/img4.png" alt="Memory 4">
+      <div class="caption">
+        <h3>The Understanding Phase</h3>
+        <p>If you push through, you start to accept each other's differences and rebuild trust.</p>
+      </div>
+    </div>
+    <div class="gallery-item">
+      <img src="images/img5.png" alt="Memory 5">
+      <div class="caption">
+        <h3>The Growth Phase</h3>
+        <p>Love matures into partnership. You build stronger communication, respect, and shared goals.</p>
+      </div>
+    </div>
+    <div class="gallery-item">
+      <img src="images/img6.jpeg" alt="Memory 6">
+      <div class="caption">
+        <h3>The Forever Phase</h3>
+        <p>It's not perfect but it's real, lasting, and deeply rooted in love, loyalty, and resilience.</p>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <span>രണ്ട് ഹൃദയങ്ങൾ ചേർന്നൊരു സ്നേഹയാത്ര,</span>
+    <span>വിശ്വാസം കൈപിടിച്ച് മുന്നോട്ട് കൊണ്ടുപോകുന്നൊരു വഴി.</span>
+    <span>ജീവിതം മുഴുവൻ സ്നേഹത്തിന്റെ പൂക്കൾ വിരിയട്ടെ,</span>
+    <span>നിങ്ങളുടെ കഥ ശാശ്വത പ്രണയമായി മാറട്ടെ.</span>
+    <span>– ഒരു അജ്ഞാത സുഹൃത്ത്</span>
+  </footer>
+
+  <!-- Music -->
+  <audio id="bg-music" autoplay loop>
+    <source src="music/song.mp3" type="audio/mpeg">
+  </audio>
+
+  <script>
+    // Start music on click
+    document.addEventListener('click', () => {
+      const music = document.getElementById('bg-music');
+      if (music.paused) {
+        music.play();
+        document.querySelector('.music-hint').style.display = 'none';
+      }
+    });
+
+    // Scroll animations
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          if (entry.target.tagName === "IMG") {
+            entry.target.classList.add('visible');
+            const caption = entry.target.nextElementSibling;
+            if (caption) {
+              setTimeout(() => caption.classList.add('visible'), 2000);
+            }
+          } else if (entry.target.tagName === "FOOTER") {
+            const lines = entry.target.querySelectorAll("span");
+            lines.forEach((line, index) => {
+              setTimeout(() => {
+                line.classList.add("visible");
+              }, index * 1500);
+            });
+          }
+        }
+      });
+    }, { threshold: 0.2 });
+
+    document.querySelectorAll('img, footer').forEach(el => observer.observe(el));
+  </script>
+</body>
+</html>
